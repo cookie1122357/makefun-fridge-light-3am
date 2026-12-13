@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "3 a.m.: you ate your sister's labeled lasagna, whispered "
-    "'she'd want me strong,' and will blame the cat at breakfast."
+    "3 a.m.: you ate your sister's labeled lasagna, whispered 'she'd want "
+    "me strong,' and will blame the cat at breakfast — I lit it all, "
+    "and the cat was asleep."
 )
 
 
